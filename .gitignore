@@ -1,0 +1,12 @@
+# Simulation outputs
+sim
+*.out
+*.vvp
+*.vcd
+*.fst
+
+# Generated results
+*_results.csv
+
+# macOS
+.DS_Store
